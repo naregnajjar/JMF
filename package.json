@@ -3,11 +3,12 @@
   "private": true,
   "scripts": {
     "prepare": "husky",
-    "format": "prettier --write \"**/*.{html,css,js,jsx,ts,tsx,json,md}\"",
+    "format": "npm --prefix web run lint -- --fix src && prettier --write \"**/*.{html,css,js,jsx,ts,tsx,json,md}\"",
     "format:check": "prettier --check \"**/*.{html,css,js,jsx,ts,tsx,json,md}\"",
     "lint": "npm --prefix web run lint && npm --prefix studio run lint",
     "sort:css": "postcss --config tools/postcss-sorting --no-map --replace",
-    "check": "npm run format:check && npm run lint"
+    "typecheck": "npm --prefix web run typecheck && npm --prefix studio run typecheck",
+    "check": "npm run format:check && npm run lint && npm run typecheck"
   },
   "devDependencies": {
     "husky": "^9.1.7",
@@ -19,8 +20,8 @@
   },
   "lint-staged": {
     "**/!(*.min).css": "postcss --config tools/postcss-sorting --no-map --replace",
-    "**/*.{html,css,js,jsx,ts,tsx,json,md}": "prettier --write",
     "web/**/*.{js,jsx,ts,tsx}": "npm --prefix web run lint -- --fix",
-    "studio/**/*.{js,jsx,ts,tsx}": "npm --prefix studio run lint -- --fix"
+    "studio/**/*.{js,jsx,ts,tsx}": "npm --prefix studio run lint -- --fix",
+    "**/*.{html,css,js,jsx,ts,tsx,json,md}": "prettier --write"
   }
 }

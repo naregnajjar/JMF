@@ -74,7 +74,7 @@ interface Person {
   /** User's name. */
   name: string;
   /** User's country code. */
-  countryCode: "ru" | "kz" | "ua";
+  countryCode: 'ru' | 'kz' | 'ua';
 }
 
 type User = Person | UnknownPerson;
@@ -100,7 +100,7 @@ Flags are boolean variables. Use camelCase names with an `is`, `are`, or
 ```js
 const obj = {
   key: 0,
-  "key-key": 1,
+  'key-key': 1,
 };
 ```
 
@@ -109,7 +109,7 @@ const obj = {
 Put a space after each comma:
 
 ```js
-const fellowship = ["foo", "bar", "baz"];
+const fellowship = ['foo', 'bar', 'baz'];
 ```
 
 ## Strings
@@ -149,21 +149,6 @@ const cleanedCustomFields = _.filter(customFields, (customField) => {
 });
 ```
 
-# Underscore and Lodash
-
-- Use Underscore/Lodash methods as much as possible.
-- For a three-level chain, use the `_()` syntax.
-
-```js
-const sum = _(items).reduce((total, item) => {
-  if (_.isObject(item)) {
-    return total + item.value;
-  }
-
-  return total + item;
-}, 0);
-```
-
 # When to use `interface` or `type`
 
 - Use `interface` to describe objects.
@@ -190,7 +175,7 @@ if (condition) {
 - Do not use Yoda conditions.
 
 ```js
-if (getType() === "driving") {
+if (getType() === 'driving') {
   // ...
 }
 ```

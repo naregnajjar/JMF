@@ -1,0 +1,281 @@
+.footer {
+  position: relative;
+  margin-top: 100px;
+  padding-top: 80px;
+  overflow: hidden;
+  color: #fff;
+  background-color: #39194d;
+}
+
+.footer a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer a:hover,
+.footer a:focus-visible {
+  color: var(--primeryViolet);
+}
+
+.topSection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 75px;
+  border-bottom: 1px solid rgb(255 255 255 / 13%);
+  padding-bottom: 80px;
+}
+
+.logo {
+  width: 165px;
+  height: auto;
+  object-fit: contain;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+  max-width: 100%;
+  margin-left: auto;
+}
+
+.statCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 auto;
+  justify-content: center;
+  min-height: 62px;
+  border-radius: 50px;
+  padding: 10px 30px 10px 75px;
+  background-color: rgb(255 255 255 / 13%);
+}
+
+.statIconContainer {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  display: block;
+  width: 50px;
+  height: 62px;
+  border-right: 1px solid rgb(255 255 255 / 20%);
+  padding: 7px;
+  color: #fff;
+  transform: translateY(-50%);
+}
+
+.statIcon {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.statValue {
+  margin: 0;
+  color: #fff;
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.statLabel {
+  margin-top: 2px;
+  color: rgb(255 255 255 / 70%);
+  font-size: 14px;
+  line-height: 16px;
+}
+
+.footerContent {
+  padding: 0;
+}
+
+.heading {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 24px;
+  text-transform: capitalize;
+}
+
+.linkList,
+.contactList {
+  display: flex;
+  flex-direction: column;
+}
+
+.linkList {
+  gap: 12px;
+}
+
+.linkList a,
+.linkList span {
+  display: block;
+  color: rgb(255 255 255 / 80%);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  text-transform: capitalize;
+}
+
+.contactList {
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.contactList li {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding-left: 40px;
+  color: rgb(255 255 255 / 80%);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.contactList li > span:not(.contactIcon) {
+  font-size: 16px;
+}
+
+.contactIcon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 25px;
+  color: #fff;
+}
+
+.contactIcon svg {
+  display: block;
+  width: 25px;
+  height: 25px;
+}
+
+.newsletterForm {
+  position: relative;
+}
+
+.newsletterInput {
+  width: 100%;
+  border: 0;
+  border-radius: 50px;
+  padding: 15px 55px 15px 30px;
+  color: #fff;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  background-color: rgb(255 255 255 / 13%);
+}
+
+.newsletterInput::placeholder {
+  color: rgb(255 255 255 / 55%);
+}
+
+.newsletterButton {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: #fff;
+  background-color: #6c2fa0;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.socialList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+  margin-top: 35px;
+}
+
+.socialList a {
+  color: rgb(255 255 255 / 80%);
+  font-size: 20px;
+}
+
+.bottomSection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 75px;
+  border-top: 1px solid rgb(255 255 255 / 13%);
+  padding: 25px 0;
+  color: rgb(255 255 255 / 80%);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.bottomSection p,
+.legalLinks li {
+  font-size: 16px;
+}
+
+.legalLinks span {
+  font-size: 16px;
+}
+
+.legalLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 25px;
+  line-height: 24px;
+}
+
+@media (max-width: 991.98px) {
+  .topSection {
+    gap: 30px;
+  }
+
+  .stats {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .footerContent {
+    row-gap: 45px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .footer {
+    padding-top: 50px;
+  }
+
+  .topSection {
+    margin-bottom: 50px;
+    padding-bottom: 40px;
+  }
+
+  .stats {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .footerContent {
+    row-gap: 35px;
+  }
+
+  .bottomSection {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 45px;
+  }
+}

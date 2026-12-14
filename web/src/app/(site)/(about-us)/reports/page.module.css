@@ -1,0 +1,21 @@
+.reportsMain {
+  margin-top: 60px;
+}
+
+.reportsList {
+  padding: 1rem;
+}
+
+.reportsList li {
+  list-style: disc;
+}
+
+.reportsText p {
+  line-height: 28px;
+}
+
+.reportsText a,
+.reportsText a:hover {
+  color: var(--colorBlack);
+  text-decoration: underline;
+}

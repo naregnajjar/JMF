@@ -1,0 +1,22 @@
+.peopleMain {
+  margin-top: 60px;
+}
+
+.peopleSection + .peopleSection {
+  margin-top: 24px;
+}
+
+.peopleText p {
+  line-height: 28px;
+}
+
+.peopleList {
+  margin: 15px 0;
+  padding-left: 20px;
+}
+
+.peopleList li {
+  font-weight: 400;
+  font-size: 18px;
+  list-style: disc;
+}

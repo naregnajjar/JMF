@@ -1,0 +1,25 @@
+.hero {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  color: #fff;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.overlay {
+  padding: 255px 0 140px;
+  background: rgb(0 0 0 / 81%);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 767.98px) {
+  .overlay {
+    padding: 150px 0 80px;
+  }
+}

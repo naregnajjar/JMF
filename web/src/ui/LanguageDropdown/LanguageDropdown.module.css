@@ -1,0 +1,104 @@
+.languageDropdown {
+  position: relative;
+  width: 65px;
+  height: 37px;
+}
+
+.languageDropdown :global(.dropdown-toggle) {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 65px;
+  height: 37px;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+  color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 37px;
+  text-align: left;
+  text-decoration: none;
+  background: transparent;
+}
+
+.languageDropdown :global(.dropdown-toggle)::after {
+  display: none;
+}
+
+.languageDropdown :global(.dropdown-toggle:hover),
+.languageDropdown :global(.dropdown-toggle:focus),
+.languageDropdown :global(.dropdown-toggle:active),
+.languageDropdown :global(.dropdown-toggle.show) {
+  border: 0;
+  box-shadow: none;
+  color: #fff;
+  background: transparent;
+}
+
+.languageChevron {
+  position: absolute;
+  top: 55%;
+  right: 0px;
+  left: 60px;
+  width: 8px;
+  height: 8px;
+  margin-top: -7px;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transition: all 0.15s ease-in-out;
+  transform: rotate(45deg);
+  transform-origin: 66% 66%;
+  pointer-events: none;
+}
+
+.languageDropdown :global(.dropdown-toggle[aria-expanded='true']) .languageChevron {
+  transform: rotate(-135deg);
+}
+
+.languageMenu {
+  z-index: 1000;
+  width: max-content;
+  min-width: 0;
+  border: 0;
+  border-radius: 10px;
+  padding: 7px 0;
+  box-shadow: 0 8px 24px rgb(149 157 165 / 20%);
+  opacity: 0;
+  background-color: #fff;
+  transition: opacity 0.15s ease-out;
+}
+
+.languageMenu:global(.dropdown-menu[data-bs-popper]) {
+  margin-top: 0;
+}
+
+.languageMenu:global(.show) {
+  opacity: 1;
+}
+
+.languageMenu :global(.dropdown-item) {
+  padding: 0 20px 0 15px;
+  color: #4a505c;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 37px;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.languageMenu :global(.dropdown-item:hover),
+.languageMenu :global(.dropdown-item:focus) {
+  color: primeryViolet;
+  background-color: transparent;
+}
+
+.languageMenu :global(.dropdown-item.active),
+.languageMenu :global(.dropdown-item.active:hover),
+.languageMenu :global(.dropdown-item.active:focus) {
+  color: var(--primeryViolet);
+  font-weight: 700;
+  background-color: transparent;
+}

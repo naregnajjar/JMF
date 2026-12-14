@@ -1,0 +1,23 @@
+.historyMain {
+  margin-top: 60px;
+}
+
+.historyIntro {
+  padding-bottom: 30px;
+}
+
+.historyText p {
+  margin-top: 20px;
+  line-height: 28px;
+}
+
+.historyList {
+  margin: 15px 0;
+  padding-left: 20px;
+}
+
+.historyList li {
+  font-weight: 400;
+  font-size: 18px;
+  list-style: disc;
+}

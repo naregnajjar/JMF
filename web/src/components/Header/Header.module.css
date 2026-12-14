@@ -1,0 +1,86 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  width: 100%;
+  background: #0000003b;
+}
+
+.topBar {
+  min-height: 37px;
+}
+
+.contactList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 35px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contactLink {
+  display: flex;
+  align-items: center;
+  gap: 5px 10px;
+  color: #fff;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 27px;
+  text-decoration: none;
+}
+
+.contactLink:hover {
+  color: #fff;
+}
+
+.contactLink span {
+  font-size: 16px;
+  line-height: 27px;
+}
+
+.contactLink img {
+  flex: none;
+  width: auto;
+  height: auto;
+  filter: brightness(0) invert(1);
+}
+
+.headerRight {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px 50px;
+}
+
+.socialLinks {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 0;
+  border-right: 1px solid #ffffff1f;
+  padding: 6px 50px 6px 0;
+  list-style: none;
+}
+
+.socialLink {
+  color: #fff;
+  font-size: 16px;
+}
+
+.socialLink:hover {
+  color: var(--colorPrimary);
+}
+
+@media (max-width: 991.98px) {
+  .topBar {
+    min-height: 37px;
+  }
+
+  .headerRight {
+    justify-content: center;
+  }
+}

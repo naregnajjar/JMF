@@ -1,13 +1,98 @@
-* {
+:root {
+  --colorPrimary: #39194d;
+  --primeryViolet: #6c2fa0;
+  --AccentMagenta: #c00073;
+  --SoftLavender: #9b7bb8;
+  --PaleLavender: #e6dcee;
+  --charcole: #252525;
+  --Mutedgray: #6b6770;
+  --notoFont: 'noto sans ';
+  --headingFont: var(--font-nunito), sans-serif;
+  --paraFont: var(--font-nunito-sans), sans-serif;
+  --cursiveFont: var(--font-caveat), cursive;
+}
+
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+html {
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
 body {
   display: flex;
   flex-direction: column;
-  min-height: 100%;
-  color: var(--foreground);
-  background: var(--background);
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--Mutedgray);
+  font-family: var(--paraFont);
+  background-color: var(--colorWhite);
+}
+
+ul,
+ol,
+li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+  color: var(--colorBlack);
+  font-family: var(--headingFont);
+}
+
+p,
+span {
+  margin: 0;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+a {
+  display: inline-block;
+  color: var(--primeryViolet);
+  text-decoration: none;
+  transition: all 0.3s linear;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: all 0.3s linear;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  border: none;
+  transition: all 0.3s linear;
+}
+
+.form-check-input:checked[type='checkbox'] {
+  --bs-form-check-bg-image: url('/images/icons/checkbox-check.svg') !important;
 }
