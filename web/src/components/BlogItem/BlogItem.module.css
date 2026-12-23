@@ -1,0 +1,91 @@
+.card {
+  margin-top: 25px;
+  border-radius: 14px;
+  padding: 10px;
+  box-shadow: 0 7px 29px rgb(100 100 111 / 20%);
+  background: white;
+}
+
+.image {
+  position: relative;
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 395 / 300;
+}
+
+.content {
+  padding: 30px 20px 15px;
+  overflow-wrap: anywhere;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 15px;
+  margin-bottom: 5px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.meta li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.meta svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: var(--Mutedgray);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.title {
+  font-weight: 800;
+  font-size: 24px;
+}
+
+.title a {
+  display: inline;
+  color: var(--colorBlack, #0d2420);
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 2px no-repeat;
+}
+
+.title a:is(:hover, :focus-visible) {
+  background-size: 100% 2px;
+}
+
+.content p {
+  display: -webkit-box;
+  margin: 15px 0 25px;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card:hover .image img {
+    transform: scale(1.1);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .title {
+    font-size: 22px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px),
+  (min-width: 1200px) and (max-width: 1399.98px) {
+  .title {
+    font-size: 20px;
+  }
+}

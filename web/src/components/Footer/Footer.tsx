@@ -36,7 +36,7 @@ const socialLinks = [
   { icon: faYoutube, label: 'YouTube' },
 ];
 
-const Footer: FC = () => (
+export const Footer: FC = () => (
   <footer className={styles.footer}>
     <Container>
       <Row>
@@ -178,8 +178,7 @@ const Footer: FC = () => (
                     <path d='M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z' />
                   </svg>
                 </span>
-                {/* TODO: Replace with the correct address. */}
-                <span>Sleepy Hollow Street 68/210. New York 1423</span>
+                <span>34 Abovian str, apt 5, Yerevan 0009, Armenia</span>
               </li>
             </ul>
           </section>
@@ -242,5 +241,3 @@ const Footer: FC = () => (
     </Container>
   </footer>
 );
-
-export default Footer;

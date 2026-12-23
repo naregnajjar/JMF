@@ -1,3 +1,5 @@
+import { faArrowUp } from '@fortawesome/free-solid-svg-icons';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import clsx from 'clsx';
 import Link from 'next/link';
 
@@ -5,13 +7,13 @@ import type { AnchorProps, ButtonProps, NativeButtonProps, NextLinkProps } from 
 
 import s from './Button.module.css';
 
-const Button = (props: ButtonProps) => {
+export const Button = (props: ButtonProps) => {
   const {
     as,
     children,
     appearance = 'primary',
     isFullWidth = false,
-    icon,
+    icon = <FontAwesomeIcon aria-hidden='true' icon={faArrowUp} className={s.arrow} />,
     iconPosition = 'right',
     className,
     ...rest
@@ -70,5 +72,3 @@ const Button = (props: ButtonProps) => {
     </button>
   );
 };
-
-export default Button;

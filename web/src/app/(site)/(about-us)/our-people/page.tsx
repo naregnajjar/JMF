@@ -1,6 +1,4 @@
-import Container from 'react-bootstrap/Container';
-
-import SitePageLayout from '@/components/SitePageLayout/SitePageLayout';
+import { SitePageLayout } from '@/components/SitePageLayout/SitePageLayout';
 
 import type { FC } from 'react';
 
@@ -10,30 +8,28 @@ const OurPeoplePage: FC = () => {
   return (
     <SitePageLayout backgroundImage='/images/backgrounds/our-people-bg.webp' title='Our People'>
       <main className={styles.peopleMain}>
-        <Container className={styles.peopleText}>
-          <section aria-labelledby='ra-advisory-title' className={styles.peopleSection}>
-            <h2 className='fw-bold mb-3' id='ra-advisory-title'>
-              RA Advisory Committee
-            </h2>
-            <p className='mb-3'>
+        <div className='rich-text'>
+          <section aria-labelledby='ra-advisory-title'>
+            <h2 id='ra-advisory-title'>RA Advisory Committee</h2>
+            <p>
               The Republic of Armenia Advisory Committee (RAAC) gives local advice to JMF. Its
               members come from the Armenian Apostolic Orthodox, Armenian Catholic, and Armenian
               Evangelical churches.
             </p>
-            <p className='fw-bold'>Current members:</p>
-            <ul className={styles.peopleList}>
+            <p>
+              <strong>Current members:</strong>
+            </p>
+            <ul>
               <li>Rev. Father Barouyr Avetisyan 1</li>
               <li>Rev. Albert Paytyan</li>
               <li>Sister Arousiag Sajonyan</li>
               <li>Karine Ghukasyan</li>
             </ul>
           </section>
-          <section aria-labelledby='jinishian-people-title' className={styles.peopleSection}>
-            <h2 className='fw-bold mb-3' id='jinishian-people-title'>
-              Who are we: the people of Jinishian
-            </h2>
-            <h3 className='fw-bold mb-3'>Staff (Team)</h3>
-            <ul className={styles.peopleList}>
+          <section aria-labelledby='jinishian-people-title'>
+            <h2 id='jinishian-people-title'>Who are we: the people of Jinishian</h2>
+            <h3>Staff (Team)</h3>
+            <ul>
               <li>Armen Hakobyan, Executive Director</li>
               <li>Eliza Minasyan, JMP Director</li>
               <li>Liana Sargsyan, Economic Development Program Coordinator / Deputy Director</li>
@@ -49,15 +45,15 @@ const OurPeoplePage: FC = () => {
               <li>Ashot Aslikyan, Office Manager</li>
               <li>Gurgen Petrosyan, Driver</li>
             </ul>
-            <h3 className='fw-bold'>Board of Trustees</h3>
-            <ul className={styles.peopleList}>
+            <h3>Board of Trustees</h3>
+            <ul>
               <li>Eliza Minasyan</li>
               <li>Philip James Woods</li>
               <li>Sara Luanne Pottschmidt</li>
               <li>Luciano Kovacs</li>
             </ul>
           </section>
-        </Container>
+        </div>
       </main>
     </SitePageLayout>
   );

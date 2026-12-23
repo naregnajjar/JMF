@@ -4,14 +4,14 @@ import Col from 'react-bootstrap/Col';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 
-import BreadcrumbText from '@/ui/BreadcrumbText/BreadcrumbText';
+import { BreadcrumbText } from '@/ui/BreadcrumbText/BreadcrumbText';
 
 import type { PageBreadcrumbProps } from './PageBreadcrumb.props';
 import type { FC } from 'react';
 
 import styles from './PageBreadcrumb.module.css';
 
-const PageBreadcrumb: FC<PageBreadcrumbProps> = ({
+export const PageBreadcrumb: FC<PageBreadcrumbProps> = ({
   title,
   breadcrumbs,
   backgroundImage,
@@ -42,5 +42,3 @@ const PageBreadcrumb: FC<PageBreadcrumbProps> = ({
     </section>
   );
 };
-
-export default PageBreadcrumb;

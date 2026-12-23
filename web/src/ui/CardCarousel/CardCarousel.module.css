@@ -1,0 +1,70 @@
+.track {
+  display: flex;
+  margin: var(--slide-gap, 30px) -12px 0;
+  padding-block: 6px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.track > li {
+  flex: 0 0 calc(100% / var(--slides-per-view, 2));
+  min-width: 0;
+  padding-inline: 12px;
+  scroll-snap-align: start;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+.dots button {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.dots button::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border: 1px solid #4240408c;
+  border-radius: 50%;
+}
+
+.dots button[aria-current] {
+  background: #ccc7c745;
+}
+
+.dots button[aria-current]::before {
+  border-color: transparent;
+  background: var(--primeryViolet);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .track {
+    scroll-behavior: smooth;
+  }
+}
+
+.track:has(+ .dots),
+.track:has(+ .dots) a {
+  cursor: grab;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.track[data-dragging] {
+  scroll-behavior: auto;
+  scroll-snap-type: none;
+}
+
+.track[data-dragging],
+.track[data-dragging] a {
+  cursor: grabbing;
+}

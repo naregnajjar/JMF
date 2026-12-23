@@ -5,15 +5,15 @@ import Col from 'react-bootstrap/Col';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 
-import MainMenu from '@/components/MainMenu/MainMenu';
+import { MainMenu } from '@/components/MainMenu/MainMenu';
 
-import LanguageDropdown from '../../ui/LanguageDropdown/LanguageDropdown';
+import { LanguageDropdown } from '../../ui/LanguageDropdown/LanguageDropdown';
 
 import type { FC } from 'react';
 
 import styles from './Header.module.css';
 
-const Header: FC = () => (
+export const Header: FC = () => (
   <header className={styles.header}>
     <Container className={styles.topBar}>
       <Row className='align-items-center'>
@@ -72,5 +72,3 @@ const Header: FC = () => (
     <MainMenu />
   </header>
 );
-
-export default Header;

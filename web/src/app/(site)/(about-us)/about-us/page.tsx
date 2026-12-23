@@ -1,21 +1,18 @@
-import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 
-import SitePageLayout from '@/components/SitePageLayout/SitePageLayout';
+import { SitePageLayout } from '@/components/SitePageLayout/SitePageLayout';
 
 import type { FC } from 'react';
 
-const Page: FC = () => {
+const AboutUsPage: FC = () => {
   return (
     <SitePageLayout backgroundImage='/images/backgrounds/breadcrumb-bg.webp' title='About Us'>
       <main className='mt-5'>
         <section>
-          <Container>
-            <Row>
-              {/* About us content */}
-              {/* video component */}
-            </Row>
-          </Container>
+          <Row>
+            {/* About us content */}
+            {/* video component */}
+          </Row>
         </section>
         <section>{/* Services */}</section>
         <section>{/* Counter Section */}</section>
@@ -30,4 +27,4 @@ const Page: FC = () => {
   );
 };
 
-export default Page;
+export default AboutUsPage;

@@ -5,9 +5,9 @@
     "prepare": "husky",
     "format": "npm --prefix web run lint -- --fix src && prettier --write \"**/*.{html,css,js,jsx,ts,tsx,json,md}\"",
     "format:check": "prettier --check \"**/*.{html,css,js,jsx,ts,tsx,json,md}\"",
-    "lint": "npm --prefix web run lint && npm --prefix studio run lint",
+    "lint": "npm --prefix web run lint",
     "sort:css": "postcss --config tools/postcss-sorting --no-map --replace",
-    "typecheck": "npm --prefix web run typecheck && npm --prefix studio run typecheck",
+    "typecheck": "npm --prefix web run typecheck",
     "check": "npm run format:check && npm run lint && npm run typecheck"
   },
   "devDependencies": {
@@ -21,7 +21,6 @@
   "lint-staged": {
     "**/!(*.min).css": "postcss --config tools/postcss-sorting --no-map --replace",
     "web/**/*.{js,jsx,ts,tsx}": "npm --prefix web run lint -- --fix",
-    "studio/**/*.{js,jsx,ts,tsx}": "npm --prefix studio run lint -- --fix",
     "**/*.{html,css,js,jsx,ts,tsx,json,md}": "prettier --write"
   }
 }

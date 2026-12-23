@@ -5,9 +5,10 @@ import '@fortawesome/fontawesome-svg-core/styles.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 
 import './globals.css';
+import './rich-text.css';
 
-import Footer from '@/components/Footer/Footer';
-import Header from '@/components/Header/Header';
+import { Footer } from '@/components/Footer/Footer';
+import { Header } from '@/components/Header/Header';
 
 import type { ReactNode } from 'react';
 
@@ -56,6 +57,9 @@ const nunitoSans = localFont({
 });
 
 interface LayoutProps {
+  /**
+   * Page content rendered inside the root layout.
+   * */
   children: ReactNode;
 }
 

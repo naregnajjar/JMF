@@ -1,0 +1,130 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  border: 1px dashed #ddd;
+  border-radius: 12px;
+  padding: 30px;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  text-align: center;
+  transition: border-color 0.3s linear;
+  isolation: isolate;
+}
+
+.card::after {
+  content: '';
+  position: absolute;
+  bottom: -60px;
+  left: -60px;
+  z-index: -1;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: var(--corner, #f3ffda);
+  transition: transform 0.3s linear;
+}
+
+.card:is(:hover, :focus-within) {
+  border-color: var(--accent, yellowgreen);
+}
+
+.card:is(:hover, :focus-within)::after {
+  transform: translate(10px, -10px) scale(1.15);
+}
+
+.photo {
+  position: relative;
+  width: 100%;
+  margin-bottom: 16px;
+  aspect-ratio: 4 / 3;
+}
+
+.icon {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 35px;
+  border-radius: 100% 60% 60% 100% / 100% 100% 60% 60%;
+  background: var(--accent, yellowgreen);
+}
+
+.icon img {
+  padding: 15px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.title {
+  font-weight: 800;
+  font-size: 24px;
+}
+
+.title a {
+  display: inline;
+  color: var(--colorBlack, #0d2420);
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 2px no-repeat;
+}
+
+.title a:is(:hover, :focus-visible) {
+  background-size: 100% 2px;
+}
+
+.card p {
+  margin: 10px 0 25px;
+}
+
+.card > a {
+  margin-top: auto;
+}
+
+@media (max-width: 1399.98px) {
+  .card {
+    padding-inline: 15px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .card p {
+    font-size: 16px;
+  }
+}
+
+li:nth-child(8n + 2) > .card {
+  --accent: orange;
+  --corner: #fef3df;
+}
+
+li:nth-child(8n + 3) > .card {
+  --accent: blue;
+  --corner: #f3f3ff;
+}
+
+li:nth-child(8n + 4) > .card {
+  --accent: orangered;
+  --corner: #ffe7de;
+}
+
+li:nth-child(8n + 5) > .card {
+  --accent: #ff5f7b;
+  --corner: #ffe8ec;
+}
+
+li:nth-child(8n + 6) > .card {
+  --accent: cadetblue;
+  --corner: #e6f5f5;
+}
+
+li:nth-child(8n + 7) > .card {
+  --accent: violet;
+  --corner: #ffe8ff;
+}
+
+li:nth-child(8n + 8) > .card {
+  --accent: blueviolet;
+  --corner: #e7d4f9;
+}

@@ -1,20 +1,16 @@
-import Container from 'react-bootstrap/Container';
-
-import SitePageLayout from '@/components/SitePageLayout/SitePageLayout';
+import { SitePageLayout } from '@/components/SitePageLayout/SitePageLayout';
 
 import type { FC } from 'react';
 
 import styles from './page.module.css';
 
-const OurHistory: FC = () => {
+const OurHistoryPage: FC = () => {
   return (
     <SitePageLayout backgroundImage='/images/backgrounds/our-history-bg.webp' title='Our History'>
       <main className={styles.historyMain}>
-        <Container className={styles.historyText}>
-          <section aria-labelledby='jmf-history-title' className={styles.historyIntro}>
-            <h2 className='fw-bold' id='jmf-history-title'>
-              Jinishian Memorial Foundation (JMF)
-            </h2>
+        <div className='rich-text'>
+          <section aria-labelledby='jmf-history-title'>
+            <h2 id='jmf-history-title'>Jinishian Memorial Foundation (JMF)</h2>
             <p>
               JMF began work in Armenia in 1993 and became legally registered in Armenia as a local
               foundation in 1999. JMF is primarily sponsored by the Jinishian Memorial Program (JMP)
@@ -45,7 +41,7 @@ const OurHistory: FC = () => {
               <strong>Strategies</strong> JMF aims to adapt to meet current needs of Armenian
               communities by providing relief and development through these goals:
             </p>
-            <ul className={styles.historyList}>
+            <ul>
               <li>
                 Ensure quality education and participatory management at schools throughout Armenia
               </li>
@@ -62,10 +58,8 @@ const OurHistory: FC = () => {
             </ul>
           </section>
           <section aria-labelledby='core-values-title'>
-            <h3 className='fw-bold' id='core-values-title'>
-              Core Values
-            </h3>
-            <ul className={styles.historyList}>
+            <h3 id='core-values-title'>Core Values</h3>
+            <ul>
               <li>
                 Stewardship of the will and funds: JMP takes good care of the Jinishian will and
                 program funds, to carry out the wishes of its donors in the best way.
@@ -92,10 +86,10 @@ const OurHistory: FC = () => {
               </li>
             </ul>
           </section>
-        </Container>
+        </div>
       </main>
     </SitePageLayout>
   );
 };
 
-export default OurHistory;
+export default OurHistoryPage;

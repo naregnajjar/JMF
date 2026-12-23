@@ -146,16 +146,6 @@
   align-items: center;
 }
 
-.donationIcon {
-  transition: transform 0.3s linear;
-  transform: rotate(45deg);
-}
-
-.donationLink:not(:disabled):hover .donationIcon,
-.donationLink:not(:disabled):focus .donationIcon {
-  transform: rotate(90deg);
-}
-
 @media (min-width: 992px) {
   .mainMenu :global(.dropdown-menu) {
     display: flex;

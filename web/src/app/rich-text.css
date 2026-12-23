@@ -1,0 +1,99 @@
+.rich-text {
+  overflow-wrap: anywhere;
+  color: var(--Mutedgray);
+  font-family: var(--paraFont);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+.rich-text :where(p, span) {
+  font: inherit;
+}
+
+.rich-text :where(p, ul, ol, blockquote, section) + * {
+  margin-top: 1rem;
+}
+
+.rich-text :where(h2, h3, h4, h5, h6) {
+  margin-bottom: 1rem;
+  color: var(--colorPrimary);
+  font-family: var(--headingFont);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.rich-text h2 {
+  margin-bottom: 1.25rem;
+  font-size: clamp(1.625rem, 2.6vw, 2.25rem);
+}
+
+.rich-text h3 {
+  font-size: clamp(1.375rem, 2vw, 1.75rem);
+}
+
+.rich-text h4 {
+  font-size: 1.25rem;
+}
+
+.rich-text :is(h5, h6) {
+  font-size: 1.125rem;
+}
+
+.rich-text * + :is(section, h2, h3) {
+  margin-top: 1.75rem;
+}
+
+.rich-text strong {
+  color: var(--charcole);
+  font-weight: 700;
+}
+
+.rich-text a {
+  display: inline;
+  color: var(--primeryViolet);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.rich-text a:is(:hover, :focus-visible) {
+  color: var(--AccentMagenta);
+}
+
+.rich-text :is(ul, ol) {
+  padding-inline-start: 1.5em;
+}
+
+.rich-text ul > li {
+  list-style: disc;
+}
+
+.rich-text ol > li {
+  list-style: decimal;
+}
+
+.rich-text li::marker {
+  color: var(--primeryViolet);
+}
+
+.rich-text blockquote {
+  margin-bottom: 0;
+  border-inline-start: 4px solid var(--SoftLavender);
+  padding-inline-start: 1rem;
+  color: var(--colorPrimary);
+  font-style: italic;
+}
+
+.rich-text mark {
+  border-radius: 0.2em;
+  padding: 0 0.15em;
+  color: var(--colorPrimary);
+  background-color: var(--PaleLavender);
+}
+
+.rich-text .rich-text__primary {
+  color: var(--colorPrimary);
+}
+
+.rich-text .rich-text__accent {
+  color: var(--AccentMagenta);
+}

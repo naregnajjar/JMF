@@ -1,0 +1,16 @@
+.field {
+  margin-top: 20px;
+}
+
+.label {
+  color: var(--charcole);
+}
+
+.input {
+  border-color: #e4e7e9;
+  padding: 12px 20px;
+}
+
+.input::placeholder {
+  color: #a6a6ac;
+}

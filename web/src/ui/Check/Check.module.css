@@ -1,0 +1,23 @@
+.input[type='checkbox'] {
+  border-color: #e4e7e9;
+  box-shadow: none;
+}
+
+.input[type='checkbox'],
+.label {
+  cursor: pointer;
+}
+
+.input[type='checkbox']:checked {
+  border-color: var(--primeryViolet);
+  background-color: var(--primeryViolet);
+}
+
+.input[type='checkbox']:focus {
+  border-color: var(--primeryViolet);
+  cursor: pointer;
+}
+
+.label {
+  color: var(--charcole);
+}

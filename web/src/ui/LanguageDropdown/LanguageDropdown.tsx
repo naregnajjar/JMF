@@ -14,7 +14,7 @@ const LANGUAGES = [
 
 type Language = (typeof LANGUAGES)[number]['value'];
 
-const LanguageDropdown: FC = () => {
+export const LanguageDropdown: FC = () => {
   const [language, setLanguage] = useState<Language>('en');
 
   const selectedLanguageLabel = language === 'en' ? 'English' : 'Armenian';
@@ -60,5 +60,3 @@ const LanguageDropdown: FC = () => {
     </Dropdown>
   );
 };
-
-export default LanguageDropdown;

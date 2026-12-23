@@ -1,7 +1,5 @@
 'use client';
 
-import { faArrowUp } from '@fortawesome/free-solid-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import clsx from 'clsx';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -12,37 +10,36 @@ import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 import NavDropdown from 'react-bootstrap/NavDropdown';
 
-import Button from '@/ui/Button/Button';
+import { Button } from '@/ui/Button/Button';
 
 import type { FC } from 'react';
 
 import styles from './MainMenu.module.css';
 
 const ABOUT_LINKS = [
-  { href: '/our-history', label: 'Our History' },
-  { href: '/about-us', label: 'Mission, Vision & Strategies Core Values' },
-  { href: '/our-people', label: 'RA Advisory Committee' },
-  { href: '/our-people', label: 'Who are we (the people of Jinishian)' },
-  { href: '/reports', label: 'Reports' },
+  { href: '/our-history', label: 'Our History, Mission and Vision' },
+  { href: '/our-people', label: 'Our People' },
+  { href: '/reports', label: 'Our Reports' },
+  { href: '/donors-and-partners', label: 'Donors and Partners' },
 ];
 
 const PROGRAM_LINKS = [
+  { href: '/all-projects-and-programs', label: 'All Projects and Programs' },
   { href: '/services', label: 'Community Development' },
-  { href: '/services', label: 'Education' },
-  { href: '/services', label: 'Economic Development' },
-  { href: '/services', label: 'Civil Society' },
-  { href: '/services', label: 'Health' },
-  { href: '/services', label: 'Relief and Spiritual Uplift' },
-  { href: '/services', label: 'View All Projects' },
+  { href: '/education', label: 'Education' },
+  { href: '/economic-development', label: 'Economic Development' },
+  { href: '/civil-society', label: 'Civil Society' },
+  { href: '/health', label: 'Health' },
 ];
 
 const MEDIA_LINKS = [
+  { href: '/news', label: 'News' },
+  { href: '/testimonial', label: 'Success Stories' },
   { href: '/blogs', label: 'Announcements' },
-  { href: '/testimonial', label: "Success Stories's" },
   { href: '/reports', label: 'Publications' },
 ];
 
-const MainMenu: FC = () => {
+export const MainMenu: FC = () => {
   const [isFixed, setIsFixed] = useState(false);
   const pathname = usePathname();
   const isAboutActive = ['/about-us', '/our-history', '/our-people'].includes(pathname);
@@ -123,7 +120,7 @@ const MainMenu: FC = () => {
               renderMenuOnMount
               title={
                 <>
-                  Programs &amp; Projects,
+                  Programs &amp; Projects
                   <span aria-hidden='true' className={styles.dropdownChevron} />
                 </>
               }
@@ -154,25 +151,12 @@ const MainMenu: FC = () => {
             <Nav.Link as={Link} href='/blogs'>
               Study Tour
             </Nav.Link>
-            <Nav.Link as={Link} href='/contact'>
+            <Nav.Link as={Link} href='/contact-us'>
               Contact
             </Nav.Link>
           </Nav>
           <div className={styles.menuRight}>
-            <Button
-              isDisabled
-              as='button'
-              href='/donors-list'
-              className={styles.donationLink}
-              icon={
-                <FontAwesomeIcon
-                  aria-hidden='true'
-                  className={styles.donationIcon}
-                  icon={faArrowUp}
-                />
-              }
-              iconPosition='right'
-            >
+            <Button as='link' href='/donate'>
               Donation
             </Button>
           </div>
@@ -181,5 +165,3 @@ const MainMenu: FC = () => {
     </Navbar>
   );
 };
-
-export default MainMenu;

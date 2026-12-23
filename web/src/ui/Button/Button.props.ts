@@ -9,13 +9,13 @@ interface CommonProps {
   /**
    * Visual style of the button.
    * */
-  appearance?: 'primary';
+  appearance?: 'primary' | 'secondary';
   /**
    * Whether the button fills the width of its container.
    * */
   isFullWidth?: boolean;
   /**
-   * Optional icon displayed alongside the content.
+   * Overrides the default arrow. Pass null to hide it.
    * */
   icon?: ReactNode;
   /**

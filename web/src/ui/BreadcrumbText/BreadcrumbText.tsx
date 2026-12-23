@@ -17,7 +17,12 @@ const faHome: IconDefinition = {
   iconName: 'house',
 };
 
-const BreadcrumbText: FC<BreadcrumbTextProps> = ({ title, breadcrumbs, headingId, className }) => {
+export const BreadcrumbText: FC<BreadcrumbTextProps> = ({
+  title,
+  breadcrumbs,
+  headingId,
+  className,
+}) => {
   return (
     <div className={clsx(styles.breadcrumbText, className)}>
       <h1 className={styles.title} id={headingId}>
@@ -43,5 +48,3 @@ const BreadcrumbText: FC<BreadcrumbTextProps> = ({ title, breadcrumbs, headingId
     </div>
   );
 };
-
-export default BreadcrumbText;

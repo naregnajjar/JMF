@@ -1,6 +1,4 @@
-import Container from 'react-bootstrap/Container';
-
-import SitePageLayout from '@/components/SitePageLayout/SitePageLayout';
+import { SitePageLayout } from '@/components/SitePageLayout/SitePageLayout';
 
 import type { FC } from 'react';
 
@@ -93,9 +91,9 @@ const ReportsPage: FC = () => {
   return (
     <SitePageLayout backgroundImage='/images/backgrounds/reports-bg.webp' title='Our Reports'>
       <main className={styles.reportsMain}>
-        <Container className={styles.reportsText}>
+        <div className='rich-text'>
           <p>Read our latest reports here:</p>
-          <ul className={styles.reportsList}>
+          <ul>
             {REPORTS.map(({ href, label }) => (
               <li key={href}>
                 <a href={href} rel='noopener noreferrer' target='_blank'>
@@ -104,7 +102,7 @@ const ReportsPage: FC = () => {
               </li>
             ))}
           </ul>
-        </Container>
+        </div>
       </main>
     </SitePageLayout>
   );

@@ -1,0 +1,59 @@
+.main {
+  margin-top: 60px;
+}
+
+.content {
+  line-height: 1.65;
+}
+
+.options {
+  border-radius: 1rem;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  background: #f7f3fa;
+}
+
+.options h2 {
+  margin-bottom: 0.75rem;
+  color: var(--colorPrimary);
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.options > div + div {
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--PaleLavender);
+  padding-top: 1.5rem;
+}
+
+.options address {
+  margin: 0.5rem 0 0;
+  color: var(--charcole);
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 768px) {
+  .options {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .options > div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .options > div > :last-child {
+    margin-block: auto;
+  }
+
+  .options > div + div {
+    margin-top: 0;
+    border-top: 0;
+    border-left: 1px solid var(--PaleLavender);
+    padding-top: 0;
+    padding-left: 2rem;
+  }
+}

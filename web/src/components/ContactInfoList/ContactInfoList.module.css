@@ -1,0 +1,9 @@
+.list > li {
+  margin-bottom: 0;
+}
+
+@media (min-width: 992px) {
+  .list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

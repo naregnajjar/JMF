@@ -82,3 +82,26 @@
     padding-bottom: 11px;
   }
 }
+
+.arrow {
+  font-size: 14px;
+  transition: transform 0.3s linear;
+  transform: rotate(45deg);
+}
+
+.button:not(:disabled):is(:hover, :focus-visible) .arrow {
+  transform: rotate(90deg);
+}
+
+.button.secondary {
+  gap: 5px;
+  padding: 0;
+  color: var(--colorBlack, #0d2420);
+  font-size: 16px;
+  text-transform: capitalize;
+  background: transparent;
+}
+
+.secondary:not(:disabled):is(:hover, :focus-visible) {
+  color: var(--colorPrimary);
+}

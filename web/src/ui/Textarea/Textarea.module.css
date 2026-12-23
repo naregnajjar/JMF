@@ -1,0 +1,20 @@
+.field {
+  margin-top: 20px;
+}
+
+.label {
+  color: var(--charcole);
+}
+
+.textarea {
+  border-color: #e4e7e9;
+  resize: vertical;
+}
+
+.textarea.fixedSize {
+  resize: none;
+}
+
+.textarea::placeholder {
+  color: #a6a6ac;
+}
